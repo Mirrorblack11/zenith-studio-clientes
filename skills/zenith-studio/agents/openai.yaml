@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zenith Studio"
+  short_description: "Web, video, voz y mantenimiento de tu kit creativo"
+  default_prompt: "Usá $zenith-studio para elegir las herramientas de este proyecto y revisar la versión instalada sin gastar créditos."

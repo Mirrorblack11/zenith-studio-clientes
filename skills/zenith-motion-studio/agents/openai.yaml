@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zenith Motion Studio"
+  short_description: "Video, voz, música, recortes y pruebas de retención"
+  default_prompt: "Usá $zenith-motion-studio para crear un Reel vertical que muestre cómo mi producto resuelve un problema y dejalo listo para revisar."

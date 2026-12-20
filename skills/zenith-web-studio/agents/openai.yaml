@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zenith Web Studio"
+  short_description: "Scroll cinematográfico, GSAP y escenas Three.js"
+  default_prompt: "Usá $zenith-web-studio para diseñar e implementar una landing original con scroll cinematográfico, versión móvil y revisión de rendimiento."

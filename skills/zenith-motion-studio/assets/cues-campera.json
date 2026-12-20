@@ -1,0 +1,32 @@
+{
+  "duration": 19.5,
+  "cues": [
+    {"at":0.045,"fx":"impact","db":-11},
+    {"at":0.46,"fx":"paper","count":4,"step":0.075,"db":-25},
+    {"at":1.65,"fx":"swipe","pitch":0.7,"db":-17,"pan":0.36},
+    {"at":1.82,"fx":"impact","pitch":1.35,"db":-14},
+    {"at":2.18,"fx":"impact","pitch":0.8,"db":-12,"pan":-0.3},
+    {"at":2.72,"fx":"paper","count":8,"step":0.025,"db":-23},
+    {"at":3.18,"fx":"chime","pitch":1.04,"pan":-0.2},
+    {"at":4.36,"fx":"chime","pitch":1.82,"count":1,"pan":0.2},
+    {"at":4.416,"fx":"chime","pitch":1.24,"count":1,"pan":0.2},
+    {"at":5.32,"fx":"pulse","pitch":2.3},
+    {"at":5.75,"fx":"swipe","pitch":0.5,"pan":-0.3},
+    {"at":6.3,"fx":"pulse","pan":-0.45},
+    {"at":6.59,"fx":"pulse","pan":0.45,"pitch":0.95},
+    {"at":6.88,"fx":"pulse","pan":-0.45,"pitch":0.9},
+    {"at":7.17,"fx":"pulse","pan":0.45,"pitch":0.85},
+    {"at":7.54,"fx":"stamp","db":-13},
+    {"at":8.12,"fx":"swipe","pan":0.48,"db":-17},
+    {"at":8.47,"fx":"impact","pitch":0.8,"db":-12},
+    {"at":9.55,"fx":"paper"},
+    {"at":10.68,"fx":"tap","pitch":1.8},
+    {"at":12.32,"fx":"keys","count":4,"step":0.06,"pitch":0.52},
+    {"at":13.43,"fx":"tap","db":-16},
+    {"at":14.08,"fx":"chime","pitch":0.84,"step":0.11},
+    {"at":15.07,"fx":"stamp","db":-13},
+    {"at":15.83,"fx":"swipe"},
+    {"at":16.48,"fx":"keys","step":0.054,"pitch":0.76},
+    {"at":18.41,"fx":"chime","pitch":1.05,"step":0.053,"count":3,"db":-18}
+  ]
+}

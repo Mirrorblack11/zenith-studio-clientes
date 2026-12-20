@@ -1,0 +1,57 @@
+{
+  "tema": "La última campera: dos ventas con un solo stock",
+  "segundos": 2.8,
+  "altura": 0.27,
+  "variantes": [
+    {
+      "id": "control",
+      "texto": "Vendiste dos veces la última campera",
+      "hipotesis": "La descripción directa establece la referencia."
+    },
+    {
+      "id": "pregunta",
+      "texto": "¿A cuál de los dos le devolvés la plata?",
+      "hipotesis": "Pedir una decisión abre una pregunta que retiene hasta el desenlace."
+    },
+    {
+      "id": "contraste",
+      "texto": "Dos pagos. Una sola campera.",
+      "hipotesis": "El conflicto numérico se entiende sin contexto."
+    },
+    {
+      "id": "cliente",
+      "texto": "«Pero si yo ya te pagué…»",
+      "hipotesis": "Una frase del comprador vuelve personal el problema; es una escena actuada."
+    },
+    {
+      "id": "consecuencia",
+      "texto": "Hoy te toca cancelar una venta",
+      "hipotesis": "Anticipar la consecuencia ayuda a reconocer el costo."
+    },
+    {
+      "id": "contexto",
+      "texto": "Vendés por Instagram y por la web",
+      "hipotesis": "Nombrar ambos canales filtra una audiencia pertinente."
+    },
+    {
+      "id": "momento",
+      "texto": "Los dos pedidos entran al mismo tiempo",
+      "hipotesis": "La coincidencia plantea tensión sin exagerar."
+    },
+    {
+      "id": "objeto",
+      "texto": "Queda una campera en el perchero",
+      "hipotesis": "El foco en el objeto adelanta la prueba visual."
+    },
+    {
+      "id": "diagnostico",
+      "texto": "Tus dos tiendas no comparten stock",
+      "hipotesis": "Nombrar la causa permite anticipar una respuesta útil."
+    },
+    {
+      "id": "solucion",
+      "texto": "¿Cómo evitás vender dos veces lo mismo?",
+      "hipotesis": "Una pregunta práctica crea expectativa por la demostración."
+    }
+  ]
+}

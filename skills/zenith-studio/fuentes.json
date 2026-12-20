@@ -1,0 +1,96 @@
+{
+  "web": [
+    {
+      "repo": "greensock/gsap-skills",
+      "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "root": "skills",
+      "skills": [
+        "gsap-core",
+        "gsap-scrolltrigger",
+        "gsap-timeline",
+        "gsap-react",
+        "gsap-performance",
+        "gsap-plugins",
+        "gsap-utils",
+        "gsap-frameworks"
+      ]
+    },
+    {
+      "repo": "CloudAI-X/threejs-skills",
+      "sha": "0e181866f095b5f06d005133876e926515390d95",
+      "root": "skills",
+      "skills": [
+        "threejs-fundamentals",
+        "threejs-shaders",
+        "threejs-performance",
+        "threejs-react-three-fiber",
+        "threejs-animation",
+        "threejs-loaders",
+        "threejs-lighting",
+        "threejs-asset-pipeline",
+        "threejs-postprocessing",
+        "threejs-interaction",
+        "threejs-materials",
+        "threejs-textures",
+        "threejs-geometry"
+      ]
+    },
+    {
+      "repo": "MengTo/Skills",
+      "sha": "5f5c7280d8f3f4dd8b3eda100f37e5646ea1dc9c",
+      "root": "agent-skills/web-design",
+      "skills": [
+        "build-awwwards-quality-sites",
+        "cinematic-scroll-storytelling"
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "bang-motion",
+      "repo": "bangtutorial/bang-motion",
+      "sha": "c1aa65e921c970d858705fcb4a53a8294d1a4131",
+      "path": "",
+      "blob": "bf932319e2971a9d9a6d8b79861f091cd5ffc66e"
+    },
+    {
+      "name": "vox-director",
+      "repo": "Alisa0808/vox-director",
+      "sha": "6a85a7c341610442a6a5b1885e6e0217ab82a11f",
+      "path": "",
+      "blob": "0abac47dd3851a1f18b065557c93b77db2baad73"
+    },
+    {
+      "name": "remotion-best-practices",
+      "repo": "remotion-dev/skills",
+      "sha": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "path": "skills/remotion-best-practices",
+      "blob": "a2cc76c821effcb1e2d92e595eb6ded191502b27"
+    },
+    {
+      "name": "design-taste-frontend",
+      "repo": "Leonxlnx/taste-skill",
+      "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "path": "skills/taste-skill",
+      "blob": "8d88f6903b6d34ff9f8dcfe7e21e1475b59b76b8"
+    },
+    {
+      "name": "emil-design-eng",
+      "repo": "emilkowalski/skill",
+      "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "path": "skills/emil-design-eng",
+      "blob": "72bc823051dfdb7905adfa94a257c23bd21bdd95"
+    },
+    {
+      "name": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "sha": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f",
+      "path": ".agents/skills/impeccable",
+      "blob": "ef27a00774cf77a3e1a3a872c057434dfe2c539e"
+    }
+  ],
+  "mcp": {
+    "suno": "https://api.suno.com/mcp",
+    "elevenlabs": "https://api.elevenlabs.io/v1/mcp"
+  }
+}
